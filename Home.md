@@ -1,6 +1,6 @@
 Welcome to the ServerHD wiki! 👋
 
-- To see what providers ServerHD has for applications, see [here](ApplicationProviders)
+- To see what providers ServerHD has for applications, see [here](Application-Providers)
 
 - To see what providers ServerHD has for notifications, see [here]()
 
