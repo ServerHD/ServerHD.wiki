@@ -8,9 +8,9 @@ Not all provides offer complete applications, so sometimes data is not usable or
 
 ## Providers
 
-- [Docker Unix Socket](#DockerSocket)
-- [Træfik v2 API](#Traefikv2API)
-- [Static File](#StaticFile)
+- [Docker Unix Socket](#Docker-Socket)
+- [Træfik v2 API](#Traefik-v2-API)
+- [Static File](#Static-File)
 
 ### Docker Socket
 
