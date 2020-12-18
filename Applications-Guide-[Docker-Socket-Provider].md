@@ -1,3 +1,43 @@
+- Example Provider Config (UNIX Socket) - [here](#Example-Unix)
+- Example Provider Config (TCP) - [here](#Example-TCP)
+- Guide - [here](#Guide)
+
+# Example Unix
+
+Snippet from **`./config.json`**
+```json
+"appProviders": {
+  "dockerUNIX": [
+    {
+      "friendlyName": "Local Docker",
+      "socketPath": "/var/run/docker.sock",
+      "defaultHidden": false,
+      "defaultProtected": false
+    }
+  ]
+}
+```
+
+# Example TCP
+
+Snippet from **`./config.json`**
+```json
+"appProviders": {
+  "dockerTCP": [
+    {
+      "friendlyName": "Remote Docker",
+      "socketPath": "tcp://192.168.1.75:2375",
+      "defaultHidden": false,
+      "defaultProtected": false
+    }
+  ]
+}
+```
+
+> Secure TCP connections is a TODO
+
+# Guide
+
 The below topics work with the Docker Socket (TCP or UNIX) application provider, and also when combined with the Træfik v2 API provider.
 
 ## Hide app from dashboard (and api)
